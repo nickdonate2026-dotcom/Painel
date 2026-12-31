@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NICK XIT PREMIUM</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;padding:20px;
+ background:#09090d;color:white;
+ font-family:Arial,sans-serif;
+}
+.container{max-width:500px;margin:auto}
+header{text-align:center;padding:20px}
+h1{color:#ff2438;letter-spacing:2px}
+.subtitle{color:#999;font-size:12px}
+.card{
+ background:#17171f;
+ border:1px solid #333;
+ border-radius:14px;
+ padding:16px;margin:14px 0;
+}
+h2{font-size:15px;color:#ff3449}
+.option{
+ display:flex;justify-content:space-between;
+ align-items:center;padding:14px 0;
+ border-bottom:1px solid #292933;
+}
+.option:last-child{border:0}
+input[type=checkbox]{
+ width:20px;height:20px;accent-color:#ff2438;
+}
+input[type=range]{
+ width:100%;accent-color:#ff2438;
+}
+button{
+ background:#ff2438;color:white;
+ border:0;border-radius:8px;
+ padding:12px;width:100%;
+ font-weight:bold;margin-top:10px;
+}
+small{color:#999}
+.warning{
+ color:#aaa;text-align:center;
+ font-size:11px;line-height:1.5;
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+<h1>NICK XIT</h1>
+<div class="subtitle">PREMIUM PANEL • DEMO VISUAL</div>
+</header>
+
+<div class="card">
+<h2>🎯 AIMBOT SETTINGS</h2>
+
+<div class="option">
+<span>Aimbot</span>
+<input type="checkbox">
+</div>
+
+<div class="option">
+<span>Aimbot Head</span>
+<input type="checkbox">
+</div>
+
+<div class="option">
+<span>No Recoil</span>
+<input type="checkbox">
+</div>
+
+<div class="option">
+<span>Aim FOV</span>
+<input type="checkbox">
+</div>
+
+<p>Aim FOV</p>
+<input type="range" min="10" max="180" value="90">
+</div>
+
+<div class="card">
+<h2>👁️ ESP SETTINGS</h2>
+
+<div class="option">
+<span>ESP Line</span>
+<input type="checkbox">
+</div>
+
+<div class="option">
+<span>ESP Box</span>
+<input type="checkbox">
+</div>
+
+<div class="option">
+<span>ESP Name</span>
+<input type="checkbox">
+</div>
+
+<div class="option">
+<span>ESP Distance</span>
+<input type="checkbox">
+</div>
+</div>
+
+<div class="card">
+<h2>⚙️ CONFIGURAÇÕES</h2>
+<p>Sensibilidade</p>
+<input type="range" min="1" max="100" value="75">
+<p>HUD</p>
+<input type="range" min="1" max="100" value="60">
+
+<button onclick="alert('Configuração visual restaurada!')">
+RESTAURAR PADRÃO
+</button>
+</div>
+
+
+</div>
+</body>
+</html>
